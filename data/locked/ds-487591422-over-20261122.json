@@ -1,6 +1,6 @@
 {
   "id": "ds-487591422-over-20261122",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "巴塞羅那 對 維拉利爾",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-19T01:16:49+08:00",
   "lock_time_label": "2026年11月19日 01:16（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 5，結果偏大）",
+  "score": {
+    "home": 3,
+    "away": 2
+  },
+  "score_label": "3–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-11-29T12:02:30+08:00",
+  "settled_at_label": "2026年11月29日 12:02（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }
