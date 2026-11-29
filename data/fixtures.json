@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-11-29T12:02:13+08:00",
+  "generated_at": "2026-11-29T23:32:44+08:00",
   "season": 2026,
   "window": {
     "from": "2026-10-15",
@@ -3625,11 +3625,11 @@
       "home": "愛華頓",
       "away": "利物浦",
       "match": "愛華頓 對 利物浦",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 3743337445,
@@ -3642,11 +3642,11 @@
       "home": "華倫西亞",
       "away": "奧沙辛拿",
       "match": "華倫西亞 對 奧沙辛拿",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 2515682364,
@@ -3659,11 +3659,11 @@
       "home": "歐塞爾",
       "away": "馬賽",
       "match": "歐塞爾 對 馬賽",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 2,
+      "score_label": "0-2"
     },
     {
       "id": 275014064,
@@ -3676,11 +3676,11 @@
       "home": "白禮頓",
       "away": "紐卡素",
       "match": "白禮頓 對 紐卡素",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 1,
+      "score_label": "0-1"
     },
     {
       "id": 503441318,
@@ -3693,11 +3693,11 @@
       "home": "富咸",
       "away": "般尼茅夫",
       "match": "富咸 對 般尼茅夫",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 1,
+      "away_goals": 2,
+      "score_label": "1-2"
     },
     {
       "id": 1339857498,
@@ -3710,11 +3710,11 @@
       "home": "新特蘭",
       "away": "熱刺",
       "match": "新特蘭 對 熱刺",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 1,
+      "score_label": "0-1"
     },
     {
       "id": 3869587588,
@@ -3727,11 +3727,11 @@
       "home": "水晶宮",
       "away": "赫爾城",
       "match": "水晶宮 對 赫爾城",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 2,
+      "score_label": "0-2"
     },
     {
       "id": 1562415196,
@@ -3744,11 +3744,11 @@
       "home": "弗賴堡",
       "away": "萊比錫",
       "match": "弗賴堡 對 萊比錫",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "HT",
+      "status_label": "中場",
+      "home_goals": 2,
+      "away_goals": 0,
+      "score_label": "2-0"
     },
     {
       "id": 990130438,
@@ -3761,11 +3761,11 @@
       "home": "拉科魯尼亞",
       "away": "巴塞羅那",
       "match": "拉科魯尼亞 對 巴塞羅那",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 1244835390,
