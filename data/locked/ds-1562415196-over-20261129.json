@@ -1,6 +1,6 @@
 {
   "id": "ds-1562415196-over-20261129",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "弗賴堡 對 萊比錫",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-29T12:03:18+08:00",
   "lock_time_label": "2026年11月29日 12:03（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 4，結果偏大）",
+  "score": {
+    "home": 2,
+    "away": 2
+  },
+  "score_label": "2–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-11-30T11:27:36+08:00",
+  "settled_at_label": "2026年11月30日 11:27（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }
