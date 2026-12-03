@@ -1,6 +1,6 @@
 {
   "id": "ds-3480503213-over-20261203",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "皇家蘇斯達 對 皇家馬德里",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-30T11:28:21+08:00",
   "lock_time_label": "2026年11月30日 11:28（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 4，結果偏大）",
+  "score": {
+    "home": 0,
+    "away": 4
+  },
+  "score_label": "0–4",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-03T11:32:47+08:00",
+  "settled_at_label": "2026年12月3日 11:32（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

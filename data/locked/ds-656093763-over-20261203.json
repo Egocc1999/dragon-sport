@@ -1,6 +1,6 @@
 {
   "id": "ds-656093763-over-20261203",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "車路士 對 水晶宮",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-29T23:34:03+08:00",
   "lock_time_label": "2026年11月29日 23:34（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 3，結果偏大）",
+  "score": {
+    "home": 2,
+    "away": 1
+  },
+  "score_label": "2–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-03T11:32:47+08:00",
+  "settled_at_label": "2026年12月3日 11:32（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }
