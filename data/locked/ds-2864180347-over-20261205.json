@@ -1,6 +1,6 @@
 {
   "id": "ds-2864180347-over-20261205",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "拜仁慕尼黑 對 帕德博恩",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-01T11:34:38+08:00",
   "lock_time_label": "2026年12月1日 11:34（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 1，結果偏小）",
+  "score": {
+    "home": 1,
+    "away": 0
+  },
+  "score_label": "1–0",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-05T11:29:37+08:00",
+  "settled_at_label": "2026年12月5日 11:29（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }
