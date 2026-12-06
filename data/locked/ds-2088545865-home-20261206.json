@@ -1,6 +1,6 @@
 {
   "id": "ds-2088545865-home-20261206",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "巴塞羅那 對 維戈切爾達",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-30T11:28:21+08:00",
   "lock_time_label": "2026年11月30日 11:28（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（賽果 主勝）",
+  "score": {
+    "home": 4,
+    "away": 1
+  },
+  "score_label": "4–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

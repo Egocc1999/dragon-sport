@@ -1,6 +1,6 @@
 {
   "id": "ds-4126839747-over-20261206",
-  "status": "locked",
+  "status": "settled",
   "league": "法甲",
   "league_id": 3614399544,
   "match": "朗斯 對 勒阿弗爾",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-30T11:28:21+08:00",
   "lock_time_label": "2026年11月30日 11:28（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 1，結果偏小）",
+  "score": {
+    "home": 0,
+    "away": 1
+  },
+  "score_label": "0–1",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }

@@ -1,6 +1,6 @@
 {
   "id": "ds-3488044845-over-20261206",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "法蘭克福 對 雲達不萊梅",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-30T11:28:21+08:00",
   "lock_time_label": "2026年11月30日 11:28（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 3，結果偏大）",
+  "score": {
+    "home": 2,
+    "away": 1
+  },
+  "score_label": "2–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

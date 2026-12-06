@@ -1,6 +1,6 @@
 {
   "id": "ds-1457759905-over-20261205",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "奧格斯堡 對 科隆",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-29T23:34:03+08:00",
   "lock_time_label": "2026年11月29日 23:34（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 2，結果偏小）",
+  "score": {
+    "home": 2,
+    "away": 0
+  },
+  "score_label": "2–0",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }

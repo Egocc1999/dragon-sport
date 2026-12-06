@@ -1,6 +1,6 @@
 {
   "id": "ds-26824400-over-20261205",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "聯合柏林 對 漢堡",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-01T23:27:41+08:00",
   "lock_time_label": "2026年12月1日 23:27（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 3，結果偏大）",
+  "score": {
+    "home": 1,
+    "away": 2
+  },
+  "score_label": "1–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

@@ -1,6 +1,6 @@
 {
   "id": "ds-1154879476-over-20261205",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "利華古遜 對 慕遜加柏",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-29T12:03:18+08:00",
   "lock_time_label": "2026年11月29日 12:03（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 4，結果偏大）",
+  "score": {
+    "home": 3,
+    "away": 1
+  },
+  "score_label": "3–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

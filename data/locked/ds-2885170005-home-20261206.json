@@ -1,6 +1,6 @@
 {
   "id": "ds-2885170005-home-20261206",
-  "status": "locked",
+  "status": "settled",
   "league": "法甲",
   "league_id": 3614399544,
   "match": "摩納哥 對 昂熱",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-01T23:27:41+08:00",
   "lock_time_label": "2026年12月1日 23:27（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（賽果 主勝）",
+  "score": {
+    "home": 2,
+    "away": 1
+  },
+  "score_label": "2–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-06T11:28:47+08:00",
+  "settled_at_label": "2026年12月6日 11:28（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }
