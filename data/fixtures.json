@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-06T11:28:31+08:00",
+  "generated_at": "2026-12-06T23:27:56+08:00",
   "season": 2026,
   "window": {
     "from": "2026-10-22",
@@ -3897,11 +3897,11 @@
       "home": "奧沙辛拿",
       "away": "埃爾切",
       "match": "奧沙辛拿 對 埃爾切",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 0,
+      "score_label": "2-0"
     },
     {
       "id": 1138004388,
@@ -3914,11 +3914,11 @@
       "home": "紐卡素",
       "away": "新特蘭",
       "match": "紐卡素 對 新特蘭",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 1,
+      "score_label": "0-1"
     },
     {
       "id": 1938994770,
@@ -3931,11 +3931,11 @@
       "home": "特魯瓦",
       "away": "里昂",
       "match": "特魯瓦 對 里昂",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 2,
+      "score_label": "0-2"
     },
     {
       "id": 2624961213,
@@ -3948,11 +3948,11 @@
       "home": "愛華頓",
       "away": "富咸",
       "match": "愛華頓 對 富咸",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 3406958922,
@@ -3965,11 +3965,11 @@
       "home": "沙爾克",
       "away": "多蒙特",
       "match": "沙爾克 對 多蒙特",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "HT",
+      "status_label": "中場",
+      "home_goals": 0,
+      "away_goals": 1,
+      "score_label": "0-1"
     },
     {
       "id": 4195232785,
@@ -3982,11 +3982,11 @@
       "home": "畢爾包",
       "away": "皇家馬德里",
       "match": "畢爾包 對 皇家馬德里",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 0,
+      "away_goals": 0,
+      "score_label": "0-0"
     },
     {
       "id": 2526510868,
