@@ -2,31 +2,14 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-06T23:27:56+08:00",
+  "generated_at": "2026-12-07T11:25:29+08:00",
   "season": 2026,
   "window": {
-    "from": "2026-10-22",
-    "to": "2026-12-14",
-    "today": "2026-12-06"
+    "from": "2026-10-23",
+    "to": "2026-12-15",
+    "today": "2026-12-07"
   },
   "fixtures": [
-    {
-      "id": 834827744,
-      "league": "西甲",
-      "league_id": 4212821298,
-      "kickoff": "2026-10-22T02:00:00+08:00",
-      "kickoff_label": "2026年10月22日（週四） 02:00（香港時間）",
-      "kickoff_date": "2026-10-22",
-      "kickoff_date_label": "2026年10月22日（週四）",
-      "home": "利雲特",
-      "away": "畢爾包",
-      "match": "利雲特 對 畢爾包",
-      "status": "FT",
-      "status_label": "完場",
-      "home_goals": 3,
-      "away_goals": 1,
-      "score_label": "3-1"
-    },
     {
       "id": 1510347618,
       "league": "德甲",
@@ -3914,8 +3897,8 @@
       "home": "紐卡素",
       "away": "新特蘭",
       "match": "紐卡素 對 新特蘭",
-      "status": "2H",
-      "status_label": "下半場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 0,
       "away_goals": 1,
       "score_label": "0-1"
@@ -3931,11 +3914,11 @@
       "home": "特魯瓦",
       "away": "里昂",
       "match": "特魯瓦 對 里昂",
-      "status": "2H",
-      "status_label": "下半場",
-      "home_goals": 0,
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
       "away_goals": 2,
-      "score_label": "0-2"
+      "score_label": "1-2"
     },
     {
       "id": 2624961213,
@@ -3948,11 +3931,11 @@
       "home": "愛華頓",
       "away": "富咸",
       "match": "愛華頓 對 富咸",
-      "status": "2H",
-      "status_label": "下半場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 2,
-      "away_goals": 1,
-      "score_label": "2-1"
+      "away_goals": 2,
+      "score_label": "2-2"
     },
     {
       "id": 3406958922,
@@ -3965,8 +3948,8 @@
       "home": "沙爾克",
       "away": "多蒙特",
       "match": "沙爾克 對 多蒙特",
-      "status": "HT",
-      "status_label": "中場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 0,
       "away_goals": 1,
       "score_label": "0-1"
@@ -3982,11 +3965,11 @@
       "home": "畢爾包",
       "away": "皇家馬德里",
       "match": "畢爾包 對 皇家馬德里",
-      "status": "1H",
-      "status_label": "上半場",
-      "home_goals": 0,
-      "away_goals": 0,
-      "score_label": "0-0"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 2526510868,
@@ -3999,11 +3982,11 @@
       "home": "雷恩",
       "away": "布雷斯特",
       "match": "雷恩 對 布雷斯特",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 4,
+      "away_goals": 3,
+      "score_label": "4-3"
     },
     {
       "id": 1962096791,
@@ -4016,11 +3999,11 @@
       "home": "熱刺",
       "away": "阿仙奴",
       "match": "熱刺 對 阿仙奴",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 3369611921,
@@ -4033,11 +4016,11 @@
       "home": "埃爾弗斯貝格",
       "away": "史特加",
       "match": "埃爾弗斯貝格 對 史特加",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 5,
+      "away_goals": 2,
+      "score_label": "5-2"
     },
     {
       "id": 2086930920,
@@ -4050,11 +4033,11 @@
       "home": "赫塔費",
       "away": "華倫西亞",
       "match": "赫塔費 對 華倫西亞",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 0,
+      "away_goals": 3,
+      "score_label": "0-3"
     },
     {
       "id": 136907794,
@@ -4067,11 +4050,11 @@
       "home": "馬賽",
       "away": "尼斯",
       "match": "馬賽 對 尼斯",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 0,
+      "score_label": "1-0"
     },
     {
       "id": 211924732,
@@ -4084,11 +4067,11 @@
       "home": "馬德里體育會",
       "away": "皇家貝迪斯",
       "match": "馬德里體育會 對 皇家貝迪斯",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 5,
+      "away_goals": 6,
+      "score_label": "5-6"
     },
     {
       "id": 1442752465,
@@ -4713,6 +4696,40 @@
       "home": "皇家馬德里",
       "away": "奧沙辛拿",
       "match": "皇家馬德里 對 奧沙辛拿",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 919144402,
+      "league": "西甲",
+      "league_id": 4212821298,
+      "kickoff": "2026-12-15T04:00:00+08:00",
+      "kickoff_label": "2026年12月15日（週二） 04:00（香港時間）",
+      "kickoff_date": "2026-12-15",
+      "kickoff_date_label": "2026年12月15日（週二）",
+      "home": "愛斯賓奴",
+      "away": "維戈切爾達",
+      "match": "愛斯賓奴 對 維戈切爾達",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 2816005232,
+      "league": "英超",
+      "league_id": 4160026622,
+      "kickoff": "2026-12-15T04:00:00+08:00",
+      "kickoff_label": "2026年12月15日（週二） 04:00（香港時間）",
+      "kickoff_date": "2026-12-15",
+      "kickoff_date_label": "2026年12月15日（週二）",
+      "home": "赫爾城",
+      "away": "熱刺",
+      "match": "赫爾城 對 熱刺",
       "status": "NS",
       "status_label": "未開",
       "home_goals": null,

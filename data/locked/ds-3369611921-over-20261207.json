@@ -1,6 +1,6 @@
 {
   "id": "ds-3369611921-over-20261207",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "埃爾弗斯貝格 對 史特加",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-11-30T23:32:52+08:00",
   "lock_time_label": "2026年11月30日 23:32（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 7，結果偏大）",
+  "score": {
+    "home": 5,
+    "away": 2
+  },
+  "score_label": "5–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-07T11:25:50+08:00",
+  "settled_at_label": "2026年12月7日 11:25（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

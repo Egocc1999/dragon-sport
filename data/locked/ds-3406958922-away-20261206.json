@@ -1,6 +1,6 @@
 {
   "id": "ds-3406958922-away-20261206",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "沙爾克 對 多蒙特",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-02T23:31:45+08:00",
   "lock_time_label": "2026年12月2日 23:31（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（賽果 客勝）",
+  "score": {
+    "home": 0,
+    "away": 1
+  },
+  "score_label": "0–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-07T11:25:50+08:00",
+  "settled_at_label": "2026年12月7日 11:25（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

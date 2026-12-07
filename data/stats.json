@@ -2,64 +2,64 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-06T23:28:50+08:00",
+  "generated_at": "2026-12-07T11:26:22+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "has_settled_record": true,
   "overall": {
-    "tips": 30,
-    "wins": 22,
-    "losses": 8,
+    "tips": 36,
+    "wins": 26,
+    "losses": 10,
     "pushes": 0,
     "voids": 0,
-    "win_rate": 0.7333,
-    "unit_pl": -7.5,
-    "unit_pl_counted": 8,
-    "unit_pl_missing": 22
+    "win_rate": 0.7222,
+    "unit_pl": -9.0,
+    "unit_pl_counted": 10,
+    "unit_pl_missing": 26
   },
   "by_league": {
-    "西甲": {
-      "tips": 6,
-      "wins": 6,
-      "losses": 0,
+    "法甲": {
+      "tips": 5,
+      "wins": 2,
+      "losses": 3,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 1.0,
-      "unit_pl": 0.0,
-      "unit_pl_counted": 0,
-      "unit_pl_missing": 6
+      "win_rate": 0.4,
+      "unit_pl": -2.5,
+      "unit_pl_counted": 3,
+      "unit_pl_missing": 2
     },
     "英超": {
-      "tips": 9,
-      "wins": 7,
+      "tips": 10,
+      "wins": 8,
       "losses": 2,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 0.7778,
+      "win_rate": 0.8,
       "unit_pl": -2.0,
       "unit_pl_counted": 2,
-      "unit_pl_missing": 7
-    },
-    "法甲": {
-      "tips": 3,
-      "wins": 1,
-      "losses": 2,
-      "pushes": 0,
-      "voids": 0,
-      "win_rate": 0.3333,
-      "unit_pl": -1.5,
-      "unit_pl_counted": 2,
-      "unit_pl_missing": 1
+      "unit_pl_missing": 8
     },
     "德甲": {
-      "tips": 12,
-      "wins": 8,
+      "tips": 14,
+      "wins": 10,
       "losses": 4,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 0.6667,
+      "win_rate": 0.7143,
       "unit_pl": -4.0,
       "unit_pl_counted": 4,
-      "unit_pl_missing": 8
+      "unit_pl_missing": 10
+    },
+    "西甲": {
+      "tips": 7,
+      "wins": 6,
+      "losses": 1,
+      "pushes": 0,
+      "voids": 0,
+      "win_rate": 0.8571,
+      "unit_pl": -0.5,
+      "unit_pl_counted": 1,
+      "unit_pl_missing": 6
     }
   }
 }
