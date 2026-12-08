@@ -2,12 +2,12 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-07T11:25:29+08:00",
+  "generated_at": "2026-12-08T11:27:14+08:00",
   "season": 2026,
   "window": {
-    "from": "2026-10-23",
-    "to": "2026-12-15",
-    "today": "2026-12-07"
+    "from": "2026-10-24",
+    "to": "2026-12-16",
+    "today": "2026-12-08"
   },
   "fixtures": [
     {
@@ -4084,11 +4084,11 @@
       "home": "西維爾",
       "away": "馬拉加",
       "match": "西維爾 對 馬拉加",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 6,
+      "away_goals": 1,
+      "score_label": "6-1"
     },
     {
       "id": 4124934333,

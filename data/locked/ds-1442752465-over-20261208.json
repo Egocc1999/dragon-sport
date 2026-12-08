@@ -1,6 +1,6 @@
 {
   "id": "ds-1442752465-over-20261208",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "西維爾 對 馬拉加",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-02T23:31:45+08:00",
   "lock_time_label": "2026年12月2日 23:31（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 7，結果偏大）",
+  "score": {
+    "home": 6,
+    "away": 1
+  },
+  "score_label": "6–1",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-08T11:27:27+08:00",
+  "settled_at_label": "2026年12月8日 11:27（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }
