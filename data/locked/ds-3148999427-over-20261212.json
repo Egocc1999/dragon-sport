@@ -1,6 +1,6 @@
 {
   "id": "ds-3148999427-over-20261212",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "埃爾切 對 西維爾",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-08T11:27:40+08:00",
   "lock_time_label": "2026年12月8日 11:27（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 0，結果偏小）",
+  "score": {
+    "home": 0,
+    "away": 0
+  },
+  "score_label": "0–0",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-12T11:31:09+08:00",
+  "settled_at_label": "2026年12月12日 11:31（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }
