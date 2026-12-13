@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-13T11:29:36+08:00",
+  "generated_at": "2026-12-13T23:33:25+08:00",
   "season": 2026,
   "window": {
     "from": "2026-10-29",
@@ -3829,11 +3829,11 @@
       "home": "馬德里體育會",
       "away": "華倫西亞",
       "match": "馬德里體育會 對 華倫西亞",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 2,
+      "score_label": "2-2"
     },
     {
       "id": 448877662,
@@ -3846,11 +3846,11 @@
       "home": "阿仙奴",
       "away": "般尼茅夫",
       "match": "阿仙奴 對 般尼茅夫",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 4,
+      "away_goals": 1,
+      "score_label": "4-1"
     },
     {
       "id": 1358939833,
@@ -3863,11 +3863,11 @@
       "home": "新特蘭",
       "away": "諾定咸森林",
       "match": "新特蘭 對 諾定咸森林",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 2,
+      "away_goals": 2,
+      "score_label": "2-2"
     },
     {
       "id": 1506946063,
@@ -3880,11 +3880,11 @@
       "home": "洛里昂",
       "away": "里爾",
       "match": "洛里昂 對 里爾",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 0,
+      "score_label": "0-0"
     },
     {
       "id": 2872218157,
@@ -3897,11 +3897,11 @@
       "home": "白禮頓",
       "away": "愛華頓",
       "match": "白禮頓 對 愛華頓",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 1805737317,
@@ -3914,11 +3914,11 @@
       "home": "美茵茨",
       "away": "弗賴堡",
       "match": "美茵茨 對 弗賴堡",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "HT",
+      "status_label": "中場",
+      "home_goals": 1,
+      "away_goals": 2,
+      "score_label": "1-2"
     },
     {
       "id": 2307224415,
@@ -3931,11 +3931,11 @@
       "home": "拉科魯尼亞",
       "away": "畢爾包",
       "match": "拉科魯尼亞 對 畢爾包",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 0,
+      "away_goals": 0,
+      "score_label": "0-0"
     },
     {
       "id": 3264611760,

@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-13T11:29:58+08:00",
+  "generated_at": "2026-12-13T23:33:39+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "tips": [
     {
@@ -3603,7 +3603,7 @@
     },
     {
       "id": "ds-3477823546-home-20261213",
-      "status": "locked",
+      "status": "settled",
       "league": "西甲",
       "league_id": 4212821298,
       "match": "馬德里體育會 對 華倫西亞",
@@ -3715,15 +3715,18 @@
       },
       "lock_time": "2026-12-06T23:28:50+08:00",
       "lock_time_label": "2026年12月6日 23:28（香港時間）",
-      "result": null,
-      "result_label": null,
-      "score": null,
-      "score_label": null,
-      "unit_pl": null,
-      "settled_at": null,
-      "settled_at_label": null,
-      "grade_status": null,
-      "official_status": null
+      "result": "lost",
+      "result_label": "不中（賽果 和局）",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "score_label": "2–2",
+      "unit_pl": -0.5,
+      "settled_at": "2026-12-13T23:33:39+08:00",
+      "settled_at_label": "2026年12月13日 23:33（香港時間）",
+      "grade_status": "lost",
+      "official_status": "FT"
     },
     {
       "id": "ds-3546313011-over-20261213",
