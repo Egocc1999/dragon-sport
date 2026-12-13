@@ -1,6 +1,6 @@
 {
   "id": "ds-494708561-over-20261212",
-  "status": "locked",
+  "status": "settled",
   "league": "德甲",
   "league_id": 686337048,
   "match": "多蒙特 對 奧格斯堡",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-04T11:30:05+08:00",
   "lock_time_label": "2026年12月4日 11:30（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 6，結果偏大）",
+  "score": {
+    "home": 4,
+    "away": 2
+  },
+  "score_label": "4–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-13T11:29:47+08:00",
+  "settled_at_label": "2026年12月13日 11:29（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

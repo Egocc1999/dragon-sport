@@ -2,64 +2,64 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-12T23:25:07+08:00",
+  "generated_at": "2026-12-13T11:29:58+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "has_settled_record": true,
   "overall": {
-    "tips": 39,
-    "wins": 27,
-    "losses": 12,
+    "tips": 50,
+    "wins": 35,
+    "losses": 15,
     "pushes": 0,
     "voids": 0,
-    "win_rate": 0.6923,
-    "unit_pl": -10.5,
-    "unit_pl_counted": 12,
-    "unit_pl_missing": 27
+    "win_rate": 0.7,
+    "unit_pl": -13.5,
+    "unit_pl_counted": 15,
+    "unit_pl_missing": 35
   },
   "by_league": {
     "西甲": {
-      "tips": 9,
-      "wins": 7,
-      "losses": 2,
+      "tips": 11,
+      "wins": 8,
+      "losses": 3,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 0.7778,
-      "unit_pl": -1.5,
-      "unit_pl_counted": 2,
-      "unit_pl_missing": 7
+      "win_rate": 0.7273,
+      "unit_pl": -2.5,
+      "unit_pl_counted": 3,
+      "unit_pl_missing": 8
     },
     "法甲": {
-      "tips": 6,
-      "wins": 2,
-      "losses": 4,
+      "tips": 9,
+      "wins": 3,
+      "losses": 6,
       "pushes": 0,
       "voids": 0,
       "win_rate": 0.3333,
-      "unit_pl": -3.0,
-      "unit_pl_counted": 4,
-      "unit_pl_missing": 2
-    },
-    "英超": {
-      "tips": 10,
-      "wins": 8,
-      "losses": 2,
-      "pushes": 0,
-      "voids": 0,
-      "win_rate": 0.8,
-      "unit_pl": -2.0,
-      "unit_pl_counted": 2,
-      "unit_pl_missing": 8
+      "unit_pl": -5.0,
+      "unit_pl_counted": 6,
+      "unit_pl_missing": 3
     },
     "德甲": {
-      "tips": 14,
-      "wins": 10,
+      "tips": 19,
+      "wins": 15,
       "losses": 4,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 0.7143,
+      "win_rate": 0.7895,
       "unit_pl": -4.0,
       "unit_pl_counted": 4,
-      "unit_pl_missing": 10
+      "unit_pl_missing": 15
+    },
+    "英超": {
+      "tips": 11,
+      "wins": 9,
+      "losses": 2,
+      "pushes": 0,
+      "voids": 0,
+      "win_rate": 0.8182,
+      "unit_pl": -2.0,
+      "unit_pl_counted": 2,
+      "unit_pl_missing": 9
     }
   }
 }
