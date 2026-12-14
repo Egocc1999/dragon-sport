@@ -1,6 +1,6 @@
 {
   "id": "ds-3264611760-over-20261214",
-  "status": "locked",
+  "status": "settled",
   "league": "法甲",
   "league_id": 3614399544,
   "match": "雷恩 對 摩納哥",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-06T11:29:09+08:00",
   "lock_time_label": "2026年12月6日 11:29（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 6，結果偏大）",
+  "score": {
+    "home": 4,
+    "away": 2
+  },
+  "score_label": "4–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-14T11:31:56+08:00",
+  "settled_at_label": "2026年12月14日 11:31（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

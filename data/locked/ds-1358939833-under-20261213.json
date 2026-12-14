@@ -1,6 +1,6 @@
 {
   "id": "ds-1358939833-under-20261213",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "新特蘭 對 諾定咸森林",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-07T11:26:22+08:00",
   "lock_time_label": "2026年12月7日 11:26（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 4，結果偏大）",
+  "score": {
+    "home": 2,
+    "away": 2
+  },
+  "score_label": "2–2",
+  "unit_pl": -0.5,
+  "settled_at": "2026-12-14T11:31:56+08:00",
+  "settled_at_label": "2026年12月14日 11:31（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }

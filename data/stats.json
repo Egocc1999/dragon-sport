@@ -2,64 +2,64 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-13T23:33:39+08:00",
+  "generated_at": "2026-12-14T11:32:04+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "has_settled_record": true,
   "overall": {
-    "tips": 51,
-    "wins": 35,
-    "losses": 16,
+    "tips": 61,
+    "wins": 43,
+    "losses": 18,
     "pushes": 0,
     "voids": 0,
-    "win_rate": 0.6863,
-    "unit_pl": -14.0,
-    "unit_pl_counted": 16,
-    "unit_pl_missing": 35
+    "win_rate": 0.7049,
+    "unit_pl": -15.0,
+    "unit_pl_counted": 18,
+    "unit_pl_missing": 43
   },
   "by_league": {
     "西甲": {
-      "tips": 12,
-      "wins": 8,
-      "losses": 4,
+      "tips": 14,
+      "wins": 9,
+      "losses": 5,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 0.6667,
-      "unit_pl": -3.0,
-      "unit_pl_counted": 4,
-      "unit_pl_missing": 8
-    },
-    "法甲": {
-      "tips": 9,
-      "wins": 3,
-      "losses": 6,
-      "pushes": 0,
-      "voids": 0,
-      "win_rate": 0.3333,
-      "unit_pl": -5.0,
-      "unit_pl_counted": 6,
-      "unit_pl_missing": 3
-    },
-    "德甲": {
-      "tips": 19,
-      "wins": 15,
-      "losses": 4,
-      "pushes": 0,
-      "voids": 0,
-      "win_rate": 0.7895,
-      "unit_pl": -4.0,
-      "unit_pl_counted": 4,
-      "unit_pl_missing": 15
+      "win_rate": 0.6429,
+      "unit_pl": -3.5,
+      "unit_pl_counted": 5,
+      "unit_pl_missing": 9
     },
     "英超": {
-      "tips": 11,
-      "wins": 9,
-      "losses": 2,
+      "tips": 14,
+      "wins": 11,
+      "losses": 3,
+      "pushes": 0,
+      "voids": 0,
+      "win_rate": 0.7857,
+      "unit_pl": -2.5,
+      "unit_pl_counted": 3,
+      "unit_pl_missing": 11
+    },
+    "德甲": {
+      "tips": 22,
+      "wins": 18,
+      "losses": 4,
       "pushes": 0,
       "voids": 0,
       "win_rate": 0.8182,
-      "unit_pl": -2.0,
-      "unit_pl_counted": 2,
-      "unit_pl_missing": 9
+      "unit_pl": -4.0,
+      "unit_pl_counted": 4,
+      "unit_pl_missing": 18
+    },
+    "法甲": {
+      "tips": 11,
+      "wins": 5,
+      "losses": 6,
+      "pushes": 0,
+      "voids": 0,
+      "win_rate": 0.4545,
+      "unit_pl": -5.0,
+      "unit_pl_counted": 6,
+      "unit_pl_missing": 5
     }
   }
 }

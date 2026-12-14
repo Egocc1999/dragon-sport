@@ -1,6 +1,6 @@
 {
   "id": "ds-1054002765-home-20261214",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "皇家馬德里 對 奧沙辛拿",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-06T11:29:09+08:00",
   "lock_time_label": "2026年12月6日 11:29（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（賽果 主勝）",
+  "score": {
+    "home": 5,
+    "away": 0
+  },
+  "score_label": "5–0",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-14T11:31:56+08:00",
+  "settled_at_label": "2026年12月14日 11:31（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }
