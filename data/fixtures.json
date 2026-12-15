@@ -2,12 +2,12 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-14T11:31:45+08:00",
+  "generated_at": "2026-12-15T11:27:32+08:00",
   "season": 2026,
   "window": {
-    "from": "2026-10-30",
-    "to": "2026-12-22",
-    "today": "2026-12-14"
+    "from": "2026-10-31",
+    "to": "2026-12-23",
+    "today": "2026-12-15"
   },
   "fixtures": [
     {
@@ -4084,11 +4084,11 @@
       "home": "愛斯賓奴",
       "away": "維戈切爾達",
       "match": "愛斯賓奴 對 維戈切爾達",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 2816005232,
@@ -4101,11 +4101,11 @@
       "home": "赫爾城",
       "away": "熱刺",
       "match": "赫爾城 對 熱刺",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 0,
+      "score_label": "2-0"
     },
     {
       "id": 2276116769,

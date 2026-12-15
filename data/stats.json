@@ -2,31 +2,31 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-14T11:32:04+08:00",
+  "generated_at": "2026-12-15T11:27:51+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "has_settled_record": true,
   "overall": {
-    "tips": 61,
-    "wins": 43,
+    "tips": 62,
+    "wins": 44,
     "losses": 18,
     "pushes": 0,
     "voids": 0,
-    "win_rate": 0.7049,
+    "win_rate": 0.7097,
     "unit_pl": -15.0,
     "unit_pl_counted": 18,
-    "unit_pl_missing": 43
+    "unit_pl_missing": 44
   },
   "by_league": {
     "西甲": {
-      "tips": 14,
-      "wins": 9,
+      "tips": 15,
+      "wins": 10,
       "losses": 5,
       "pushes": 0,
       "voids": 0,
-      "win_rate": 0.6429,
+      "win_rate": 0.6667,
       "unit_pl": -3.5,
       "unit_pl_counted": 5,
-      "unit_pl_missing": 9
+      "unit_pl_missing": 10
     },
     "英超": {
       "tips": 14,
