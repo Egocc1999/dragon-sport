@@ -1,6 +1,6 @@
 {
   "id": "ds-886867231-under-20261219",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "華倫西亞 對 愛斯賓奴",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-11T23:26:51+08:00",
   "lock_time_label": "2026年12月11日 23:26（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 2，結果偏小）",
+  "score": {
+    "home": 0,
+    "away": 2
+  },
+  "score_label": "0–2",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-20T11:25:49+08:00",
+  "settled_at_label": "2026年12月20日 11:25（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

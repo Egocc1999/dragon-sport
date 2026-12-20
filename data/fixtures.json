@@ -2,12 +2,12 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-19T23:29:06+08:00",
+  "generated_at": "2026-12-20T11:25:41+08:00",
   "season": 2026,
   "window": {
-    "from": "2026-11-04",
-    "to": "2026-12-27",
-    "today": "2026-12-19"
+    "from": "2026-11-05",
+    "to": "2026-12-28",
+    "today": "2026-12-20"
   },
   "fixtures": [
     {
@@ -3523,11 +3523,11 @@
       "home": "美茵茨",
       "away": "科隆",
       "match": "美茵茨 對 科隆",
-      "status": "HT",
-      "status_label": "中場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 2,
-      "away_goals": 1,
-      "score_label": "2-1"
+      "away_goals": 2,
+      "score_label": "2-2"
     },
     {
       "id": 3537652939,
@@ -3540,11 +3540,11 @@
       "home": "利華古遜",
       "away": "法蘭克福",
       "match": "利華古遜 對 法蘭克福",
-      "status": "HT",
-      "status_label": "中場",
-      "home_goals": 1,
-      "away_goals": 0,
-      "score_label": "1-0"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 4,
+      "away_goals": 1,
+      "score_label": "4-1"
     },
     {
       "id": 3818210004,
@@ -3557,11 +3557,11 @@
       "home": "埃爾弗斯貝格",
       "away": "漢堡",
       "match": "埃爾弗斯貝格 對 漢堡",
-      "status": "HT",
-      "status_label": "中場",
-      "home_goals": 0,
-      "away_goals": 0,
-      "score_label": "0-0"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 4108742528,
@@ -3574,11 +3574,11 @@
       "home": "奧格斯堡",
       "away": "帕德博恩",
       "match": "奧格斯堡 對 帕德博恩",
-      "status": "HT",
-      "status_label": "中場",
-      "home_goals": 0,
-      "away_goals": 1,
-      "score_label": "0-1"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 3,
+      "away_goals": 2,
+      "score_label": "3-2"
     },
     {
       "id": 1318498950,
@@ -3591,11 +3591,11 @@
       "home": "列斯聯",
       "away": "富咸",
       "match": "列斯聯 對 富咸",
-      "status": "1H",
-      "status_label": "上半場",
-      "home_goals": 0,
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 3,
       "away_goals": 0,
-      "score_label": "0-0"
+      "score_label": "3-0"
     },
     {
       "id": 2684061781,
@@ -3608,11 +3608,11 @@
       "home": "曼城",
       "away": "赫爾城",
       "match": "曼城 對 赫爾城",
-      "status": "1H",
-      "status_label": "上半場",
-      "home_goals": 0,
-      "away_goals": 0,
-      "score_label": "0-0"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 3779916791,
@@ -3625,11 +3625,11 @@
       "home": "般尼茅夫",
       "away": "高雲地利",
       "match": "般尼茅夫 對 高雲地利",
-      "status": "1H",
-      "status_label": "上半場",
-      "home_goals": 0,
-      "away_goals": 0,
-      "score_label": "0-0"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 1,
+      "score_label": "1-1"
     },
     {
       "id": 886867231,
@@ -3642,11 +3642,11 @@
       "home": "華倫西亞",
       "away": "愛斯賓奴",
       "match": "華倫西亞 對 愛斯賓奴",
-      "status": "1H",
-      "status_label": "上半場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 0,
-      "away_goals": 1,
-      "score_label": "0-1"
+      "away_goals": 2,
+      "score_label": "0-2"
     },
     {
       "id": 2758662766,
@@ -3659,11 +3659,11 @@
       "home": "奧沙辛拿",
       "away": "維拉利爾",
       "match": "奧沙辛拿 對 維拉利爾",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 3,
+      "score_label": "1-3"
     },
     {
       "id": 2763727404,
@@ -3676,11 +3676,11 @@
       "home": "萊比錫",
       "away": "多蒙特",
       "match": "萊比錫 對 多蒙特",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 0,
+      "score_label": "2-0"
     },
     {
       "id": 4178071766,
@@ -3693,11 +3693,11 @@
       "home": "利物浦",
       "away": "熱刺",
       "match": "利物浦 對 熱刺",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 3166228895,
@@ -3710,11 +3710,11 @@
       "home": "巴塞羅那",
       "away": "皇家蘇斯達",
       "match": "巴塞羅那 對 皇家蘇斯達",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 3,
+      "away_goals": 0,
+      "score_label": "3-0"
     },
     {
       "id": 1027745787,
@@ -4084,6 +4084,40 @@
       "home": "高雲地利",
       "away": "車路士",
       "match": "高雲地利 對 車路士",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 1524685058,
+      "league": "英超",
+      "league_id": 4160026622,
+      "kickoff": "2026-12-28T00:30:00+08:00",
+      "kickoff_label": "2026年12月28日（週一） 00:30（香港時間）",
+      "kickoff_date": "2026-12-28",
+      "kickoff_date_label": "2026年12月28日（週一）",
+      "home": "曼聯",
+      "away": "諾定咸森林",
+      "match": "曼聯 對 諾定咸森林",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 569439548,
+      "league": "英超",
+      "league_id": 4160026622,
+      "kickoff": "2026-12-28T03:00:00+08:00",
+      "kickoff_label": "2026年12月28日（週一） 03:00（香港時間）",
+      "kickoff_date": "2026-12-28",
+      "kickoff_date_label": "2026年12月28日（週一）",
+      "home": "水晶宮",
+      "away": "阿仙奴",
+      "match": "水晶宮 對 阿仙奴",
       "status": "NS",
       "status_label": "未開",
       "home_goals": null,
