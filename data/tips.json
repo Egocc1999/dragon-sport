@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-20T11:25:55+08:00",
+  "generated_at": "2026-12-20T23:31:36+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "tips": [
     {
@@ -1743,7 +1743,7 @@
     },
     {
       "id": "ds-1027745787-over-20261220",
-      "status": "locked",
+      "status": "settled",
       "league": "西甲",
       "league_id": 4212821298,
       "match": "華歷簡奴 對 馬拉加",
@@ -1855,15 +1855,18 @@
       },
       "lock_time": "2026-12-12T11:31:22+08:00",
       "lock_time_label": "2026年12月12日 11:31（香港時間）",
-      "result": null,
-      "result_label": null,
-      "score": null,
-      "score_label": null,
+      "result": "won",
+      "result_label": "中（總入球 5，結果偏大）",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "score_label": "3–2",
       "unit_pl": null,
-      "settled_at": null,
-      "settled_at_label": null,
-      "grade_status": null,
-      "official_status": null
+      "settled_at": "2026-12-20T23:31:36+08:00",
+      "settled_at_label": "2026年12月20日 23:31（香港時間）",
+      "grade_status": "won",
+      "official_status": "FT"
     },
     {
       "id": "ds-3166228895-over-20261220",
