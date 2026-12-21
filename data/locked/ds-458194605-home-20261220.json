@@ -1,6 +1,6 @@
 {
   "id": "ds-458194605-home-20261220",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "白禮頓 對 葉士域治",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-12T23:25:07+08:00",
   "lock_time_label": "2026年12月12日 23:25（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（賽果 主勝）",
+  "score": {
+    "home": 4,
+    "away": 0
+  },
+  "score_label": "4–0",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-21T11:26:44+08:00",
+  "settled_at_label": "2026年12月21日 11:26（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

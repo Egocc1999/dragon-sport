@@ -2,12 +2,12 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-20T23:31:27+08:00",
+  "generated_at": "2026-12-21T11:26:37+08:00",
   "season": 2026,
   "window": {
-    "from": "2026-11-05",
-    "to": "2026-12-28",
-    "today": "2026-12-20"
+    "from": "2026-11-06",
+    "to": "2026-12-29",
+    "today": "2026-12-21"
   },
   "fixtures": [
     {
@@ -3744,11 +3744,11 @@
       "home": "白禮頓",
       "away": "葉士域治",
       "match": "白禮頓 對 葉士域治",
-      "status": "2H",
-      "status_label": "下半場",
-      "home_goals": 3,
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 4,
       "away_goals": 0,
-      "score_label": "3-0"
+      "score_label": "4-0"
     },
     {
       "id": 719165821,
@@ -3761,11 +3761,11 @@
       "home": "新特蘭",
       "away": "水晶宮",
       "match": "新特蘭 對 水晶宮",
-      "status": "2H",
-      "status_label": "下半場",
-      "home_goals": 1,
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
       "away_goals": 2,
-      "score_label": "1-2"
+      "score_label": "2-2"
     },
     {
       "id": 1028077555,
@@ -3778,11 +3778,11 @@
       "home": "諾定咸森林",
       "away": "愛華頓",
       "match": "諾定咸森林 對 愛華頓",
-      "status": "2H",
-      "status_label": "下半場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 2,
-      "away_goals": 0,
-      "score_label": "2-0"
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 2220734073,
@@ -3795,11 +3795,11 @@
       "home": "弗賴堡",
       "away": "史特加",
       "match": "弗賴堡 對 史特加",
-      "status": "HT",
-      "status_label": "中場",
-      "home_goals": 1,
-      "away_goals": 0,
-      "score_label": "1-0"
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 3120988973,
@@ -3812,11 +3812,11 @@
       "home": "維戈切爾達",
       "away": "馬德里體育會",
       "match": "維戈切爾達 對 馬德里體育會",
-      "status": "1H",
-      "status_label": "上半場",
+      "status": "FT",
+      "status_label": "完場",
       "home_goals": 0,
-      "away_goals": 0,
-      "score_label": "0-0"
+      "away_goals": 2,
+      "score_label": "0-2"
     },
     {
       "id": 462064783,
@@ -3829,11 +3829,11 @@
       "home": "阿仙奴",
       "away": "曼聯",
       "match": "阿仙奴 對 曼聯",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 3,
+      "away_goals": 2,
+      "score_label": "3-2"
     },
     {
       "id": 3187101927,
@@ -3846,11 +3846,11 @@
       "home": "聯合柏林",
       "away": "霍芬海姆",
       "match": "聯合柏林 對 霍芬海姆",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 5,
+      "score_label": "1-5"
     },
     {
       "id": 873588762,
@@ -3863,11 +3863,11 @@
       "home": "赫塔費",
       "away": "利雲特",
       "match": "赫塔費 對 利雲特",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 1,
+      "away_goals": 0,
+      "score_label": "1-0"
     },
     {
       "id": 2771347829,
@@ -3880,11 +3880,11 @@
       "home": "阿拉維斯",
       "away": "埃爾切",
       "match": "阿拉維斯 對 埃爾切",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 0,
+      "score_label": "2-0"
     },
     {
       "id": 3600490112,
@@ -3897,11 +3897,11 @@
       "home": "沙爾克",
       "away": "慕遜加柏",
       "match": "沙爾克 對 慕遜加柏",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 3327390000,
@@ -3914,11 +3914,11 @@
       "home": "拉科魯尼亞",
       "away": "皇家馬德里",
       "match": "拉科魯尼亞 對 皇家馬德里",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 0,
+      "away_goals": 3,
+      "score_label": "0-3"
     },
     {
       "id": 2370053563,

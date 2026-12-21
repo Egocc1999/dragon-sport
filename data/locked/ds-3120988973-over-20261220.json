@@ -1,6 +1,6 @@
 {
   "id": "ds-3120988973-over-20261220",
-  "status": "locked",
+  "status": "settled",
   "league": "西甲",
   "league_id": 4212821298,
   "match": "維戈切爾達 對 馬德里體育會",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-12T23:25:07+08:00",
   "lock_time_label": "2026年12月12日 23:25（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 2，結果偏小）",
+  "score": {
+    "home": 0,
+    "away": 2
+  },
+  "score_label": "0–2",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-21T11:26:44+08:00",
+  "settled_at_label": "2026年12月21日 11:26（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }
