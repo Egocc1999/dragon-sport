@@ -1,6 +1,6 @@
 {
   "id": "ds-2527287666-over-20261222",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "車路士 對 阿士東維拉",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-14T11:32:04+08:00",
   "lock_time_label": "2026年12月14日 11:32（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 2，結果偏小）",
+  "score": {
+    "home": 0,
+    "away": 2
+  },
+  "score_label": "0–2",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-22T11:30:48+08:00",
+  "settled_at_label": "2026年12月22日 11:30（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }

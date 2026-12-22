@@ -2,12 +2,12 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-21T11:26:37+08:00",
+  "generated_at": "2026-12-22T11:30:40+08:00",
   "season": 2026,
   "window": {
-    "from": "2026-11-06",
-    "to": "2026-12-29",
-    "today": "2026-12-21"
+    "from": "2026-11-07",
+    "to": "2026-12-30",
+    "today": "2026-12-22"
   },
   "fixtures": [
     {
@@ -3931,11 +3931,11 @@
       "home": "畢爾包",
       "away": "皇家貝迪斯",
       "match": "畢爾包 對 皇家貝迪斯",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 1,
+      "score_label": "2-1"
     },
     {
       "id": 2527287666,
@@ -3948,11 +3948,11 @@
       "home": "車路士",
       "away": "阿士東維拉",
       "match": "車路士 對 阿士東維拉",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 0,
+      "away_goals": 2,
+      "score_label": "0-2"
     },
     {
       "id": 2104126602,
@@ -4118,6 +4118,57 @@
       "home": "水晶宮",
       "away": "阿仙奴",
       "match": "水晶宮 對 阿仙奴",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 279435888,
+      "league": "英超",
+      "league_id": 4160026622,
+      "kickoff": "2026-12-30T03:30:00+08:00",
+      "kickoff_label": "2026年12月30日（週三） 03:30（香港時間）",
+      "kickoff_date": "2026-12-30",
+      "kickoff_date_label": "2026年12月30日（週三）",
+      "home": "熱刺",
+      "away": "白禮頓",
+      "match": "熱刺 對 白禮頓",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 2406277575,
+      "league": "英超",
+      "league_id": 4160026622,
+      "kickoff": "2026-12-30T03:30:00+08:00",
+      "kickoff_label": "2026年12月30日（週三） 03:30（香港時間）",
+      "kickoff_date": "2026-12-30",
+      "kickoff_date_label": "2026年12月30日（週三）",
+      "home": "赫爾城",
+      "away": "列斯聯",
+      "match": "赫爾城 對 列斯聯",
+      "status": "NS",
+      "status_label": "未開",
+      "home_goals": null,
+      "away_goals": null,
+      "score_label": null
+    },
+    {
+      "id": 2924361578,
+      "league": "英超",
+      "league_id": 4160026622,
+      "kickoff": "2026-12-30T04:15:00+08:00",
+      "kickoff_label": "2026年12月30日（週三） 04:15（香港時間）",
+      "kickoff_date": "2026-12-30",
+      "kickoff_date_label": "2026年12月30日（週三）",
+      "home": "愛華頓",
+      "away": "曼城",
+      "match": "愛華頓 對 曼城",
       "status": "NS",
       "status_label": "未開",
       "home_goals": null,
