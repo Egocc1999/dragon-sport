@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-26T11:24:34+08:00",
+  "generated_at": "2026-12-26T23:31:11+08:00",
   "season": 2026,
   "window": {
     "from": "2026-11-11",
@@ -3319,11 +3319,11 @@
       "home": "阿士東維拉",
       "away": "列斯聯",
       "match": "阿士東維拉 對 列斯聯",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "FT",
+      "status_label": "完場",
+      "home_goals": 2,
+      "away_goals": 0,
+      "score_label": "2-0"
     },
     {
       "id": 37908842,
@@ -3336,11 +3336,11 @@
       "home": "愛華頓",
       "away": "新特蘭",
       "match": "愛華頓 對 新特蘭",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 0,
+      "away_goals": 0,
+      "score_label": "0-0"
     },
     {
       "id": 1344866902,
@@ -3353,11 +3353,11 @@
       "home": "葉士域治",
       "away": "賓福特",
       "match": "葉士域治 對 賓福特",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 0,
+      "away_goals": 0,
+      "score_label": "0-0"
     },
     {
       "id": 2436021711,
@@ -3370,11 +3370,11 @@
       "home": "富咸",
       "away": "白禮頓",
       "match": "富咸 對 白禮頓",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 0,
+      "away_goals": 1,
+      "score_label": "0-1"
     },
     {
       "id": 3467762326,
@@ -3387,11 +3387,11 @@
       "home": "熱刺",
       "away": "般尼茅夫",
       "match": "熱刺 對 般尼茅夫",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "1H",
+      "status_label": "上半場",
+      "home_goals": 1,
+      "away_goals": 0,
+      "score_label": "1-0"
     },
     {
       "id": 1443262292,
