@@ -1,6 +1,6 @@
 {
   "id": "ds-1344866902-away-20261226",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "葉士域治 對 賓福特",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-18T11:30:52+08:00",
   "lock_time_label": "2026年12月18日 11:30（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（賽果 和局）",
+  "score": {
+    "home": 0,
+    "away": 0
+  },
+  "score_label": "0–0",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-27T11:30:15+08:00",
+  "settled_at_label": "2026年12月27日 11:30（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }
