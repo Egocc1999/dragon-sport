@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-27T11:30:03+08:00",
+  "generated_at": "2026-12-27T23:32:41+08:00",
   "season": 2026,
   "window": {
     "from": "2026-11-12",
@@ -3438,11 +3438,11 @@
       "home": "高雲地利",
       "away": "車路士",
       "match": "高雲地利 對 車路士",
-      "status": "NS",
-      "status_label": "未開",
-      "home_goals": null,
-      "away_goals": null,
-      "score_label": null
+      "status": "2H",
+      "status_label": "下半場",
+      "home_goals": 0,
+      "away_goals": 3,
+      "score_label": "0-3"
     },
     {
       "id": 1524685058,
