@@ -2,7 +2,7 @@
   "version": 1,
   "product": "DRAGON SPORTS",
   "timezone": "Asia/Hong_Kong",
-  "generated_at": "2026-12-28T11:29:20+08:00",
+  "generated_at": "2026-12-30T11:29:37+08:00",
   "disclaimer": "V1 紙上往績，提示會在開波前鎖定，賽後不改歷史；這不保證獲勝。",
   "tips": [
     {
@@ -2611,7 +2611,7 @@
     },
     {
       "id": "ds-2924361578-over-20261230",
-      "status": "locked",
+      "status": "settled",
       "league": "英超",
       "league_id": 4160026622,
       "match": "愛華頓 對 曼城",
@@ -2723,15 +2723,18 @@
       },
       "lock_time": "2026-12-22T11:30:56+08:00",
       "lock_time_label": "2026年12月22日 11:30（香港時間）",
-      "result": null,
-      "result_label": null,
-      "score": null,
-      "score_label": null,
-      "unit_pl": null,
-      "settled_at": null,
-      "settled_at_label": null,
-      "grade_status": null,
-      "official_status": null
+      "result": "lost",
+      "result_label": "不中（總入球 0，結果偏小）",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "score_label": "0–0",
+      "unit_pl": -0.5,
+      "settled_at": "2026-12-30T11:29:37+08:00",
+      "settled_at_label": "2026年12月30日 11:29（香港時間）",
+      "grade_status": "lost",
+      "official_status": "FT"
     },
     {
       "id": "ds-569439548-over-20261228",
