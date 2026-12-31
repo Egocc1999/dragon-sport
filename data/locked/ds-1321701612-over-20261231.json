@@ -1,6 +1,6 @@
 {
   "id": "ds-1321701612-over-20261231",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "葉士域治 對 車路士",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-23T11:26:26+08:00",
   "lock_time_label": "2026年12月23日 11:26（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
+  "result": "won",
+  "result_label": "中（總入球 4，結果偏大）",
+  "score": {
+    "home": 0,
+    "away": 4
+  },
+  "score_label": "0–4",
   "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "settled_at": "2026-12-31T11:31:47+08:00",
+  "settled_at_label": "2026年12月31日 11:31（香港時間）",
+  "grade_status": "won",
+  "official_status": "FT"
 }

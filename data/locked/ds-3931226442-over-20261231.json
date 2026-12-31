@@ -1,6 +1,6 @@
 {
   "id": "ds-3931226442-over-20261231",
-  "status": "locked",
+  "status": "settled",
   "league": "英超",
   "league_id": 4160026622,
   "match": "曼聯 對 新特蘭",
@@ -112,13 +112,16 @@
   },
   "lock_time": "2026-12-23T11:26:26+08:00",
   "lock_time_label": "2026年12月23日 11:26（香港時間）",
-  "result": null,
-  "result_label": null,
-  "score": null,
-  "score_label": null,
-  "unit_pl": null,
-  "settled_at": null,
-  "settled_at_label": null,
-  "grade_status": null,
-  "official_status": null
+  "result": "lost",
+  "result_label": "不中（總入球 2，結果偏小）",
+  "score": {
+    "home": 2,
+    "away": 0
+  },
+  "score_label": "2–0",
+  "unit_pl": -1.0,
+  "settled_at": "2026-12-31T11:31:47+08:00",
+  "settled_at_label": "2026年12月31日 11:31（香港時間）",
+  "grade_status": "lost",
+  "official_status": "FT"
 }
